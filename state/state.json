@@ -2,6 +2,107 @@
  "humboldt_status": "closed",
  "history": [
   {
+   "date": "2026-11-29",
+   "items": [
+    {
+     "id": "f37a2864e1be",
+     "title": "Researcher in Spintronics (Theory)",
+     "url": "https://euraxess.ec.europa.eu/jobs/483704",
+     "source": "EURAXESS",
+     "category": "academic",
+     "region": "EU",
+     "org": "",
+     "tag": "",
+     "visa": "",
+     "priority": false
+    },
+    {
+     "id": "fd5d4bf5940e",
+     "title": "Fachexpertin oder Fachexperte Bodenkartierung",
+     "url": "https://euraxess.ec.europa.eu/jobs/483705",
+     "source": "EURAXESS",
+     "category": "academic",
+     "region": "EU",
+     "org": "",
+     "tag": "",
+     "visa": "",
+     "priority": false
+    },
+    {
+     "id": "5e155d847ad4",
+     "title": "Postdoc Combinatorics",
+     "url": "https://euraxess.ec.europa.eu/jobs/483706",
+     "source": "EURAXESS",
+     "category": "academic",
+     "region": "EU",
+     "org": "",
+     "tag": "",
+     "visa": "",
+     "priority": false
+    },
+    {
+     "id": "e82499328bf8",
+     "title": "PhD on Sprayable fire protective coating for safer construction",
+     "url": "https://euraxess.ec.europa.eu/jobs/483708",
+     "source": "EURAXESS",
+     "category": "academic",
+     "region": "EU",
+     "org": "",
+     "tag": "",
+     "visa": "",
+     "priority": false
+    },
+    {
+     "id": "cafd3f99c934",
+     "title": "Research Assistant EU-wide characterization soil microbiomes",
+     "url": "https://euraxess.ec.europa.eu/jobs/483710",
+     "source": "EURAXESS",
+     "category": "academic",
+     "region": "EU",
+     "org": "",
+     "tag": "",
+     "visa": "",
+     "priority": false
+    },
+    {
+     "id": "faeae2360d25",
+     "title": "Postdoc on the human dimensions of human-wildlife interactions",
+     "url": "https://euraxess.ec.europa.eu/jobs/483711",
+     "source": "EURAXESS",
+     "category": "academic",
+     "region": "EU",
+     "org": "",
+     "tag": "",
+     "visa": "",
+     "priority": false
+    },
+    {
+     "id": "d601f0f93362",
+     "title": "Postdoc on 3D Real-to-Sim Robot World Models (UvA+TOYOTA)",
+     "url": "https://euraxess.ec.europa.eu/jobs/483712",
+     "source": "EURAXESS",
+     "category": "academic",
+     "region": "EU",
+     "org": "",
+     "tag": "",
+     "visa": "",
+     "priority": false
+    },
+    {
+     "id": "ac53987212e4",
+     "title": "Associate R&D Director Biosciences",
+     "url": "https://euraxess.ec.europa.eu/jobs/483713",
+     "source": "EURAXESS",
+     "category": "academic",
+     "region": "EU",
+     "org": "",
+     "tag": "",
+     "visa": "",
+     "priority": false
+    }
+   ]
+  },
+  {
    "date": "2026-11-28",
    "items": [
     {
@@ -3857,83 +3958,6 @@
      "priority": false
     }
    ]
-  },
-  {
-   "date": "2026-11-15",
-   "items": [
-    {
-     "id": "34095a28cff2",
-     "title": "Scientific Software Engineer",
-     "url": "https://euraxess.ec.europa.eu/jobs/480459",
-     "source": "EURAXESS",
-     "category": "academic",
-     "region": "EU",
-     "org": "",
-     "tag": "",
-     "visa": "",
-     "priority": false
-    },
-    {
-     "id": "7802cbb94de9",
-     "title": "Arithmetic geometry and arithmetic statistics",
-     "url": "https://euraxess.ec.europa.eu/jobs/480460",
-     "source": "EURAXESS",
-     "category": "academic",
-     "region": "EU",
-     "org": "",
-     "tag": "",
-     "visa": "",
-     "priority": false
-    },
-    {
-     "id": "24e843e2cfad",
-     "title": "Postdoctor in Political Science",
-     "url": "https://euraxess.ec.europa.eu/jobs/480461",
-     "source": "EURAXESS",
-     "category": "academic",
-     "region": "EU",
-     "org": "",
-     "tag": "",
-     "visa": "",
-     "priority": false
-    },
-    {
-     "id": "c70280952d26",
-     "title": "Postdoctoral researcher in forest biodiversity",
-     "url": "https://euraxess.ec.europa.eu/jobs/480462",
-     "source": "EURAXESS",
-     "category": "academic",
-     "region": "EU",
-     "org": "",
-     "tag": "",
-     "visa": "",
-     "priority": false
-    },
-    {
-     "id": "a04ca2444969",
-     "title": "Postdoc in population genomics – adaptation in landrace rye",
-     "url": "https://euraxess.ec.europa.eu/jobs/480463",
-     "source": "EURAXESS",
-     "category": "academic",
-     "region": "EU",
-     "org": "",
-     "tag": "",
-     "visa": "",
-     "priority": false
-    },
-    {
-     "id": "f1055f5e5351",
-     "title": "Postdoc Position: Ecology of Waterway Management",
-     "url": "https://euraxess.ec.europa.eu/jobs/480467",
-     "source": "EURAXESS",
-     "category": "academic",
-     "region": "EU",
-     "org": "",
-     "tag": "",
-     "visa": "",
-     "priority": false
-    }
-   ]
   }
  ],
  "seen": [
@@ -4864,6 +4888,14 @@
   "sr-744000164048229",
   "sr-744000164068894",
   "sr-744000164083569",
-  "sr-744000164098379"
+  "sr-744000164098379",
+  "5e155d847ad4",
+  "ac53987212e4",
+  "cafd3f99c934",
+  "d601f0f93362",
+  "e82499328bf8",
+  "f37a2864e1be",
+  "faeae2360d25",
+  "fd5d4bf5940e"
  ]
 }
