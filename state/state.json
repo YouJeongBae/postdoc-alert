@@ -2,6 +2,95 @@
  "humboldt_status": "closed",
  "history": [
   {
+   "date": "2026-11-30",
+   "items": [
+    {
+     "id": "8734c19893db",
+     "title": "Postdoctoral Researcher in infection immunology and next-generation diagnostics for mosquito-borne viruses",
+     "url": "https://euraxess.ec.europa.eu/jobs/483850",
+     "source": "EURAXESS",
+     "category": "academic",
+     "region": "EU",
+     "org": "",
+     "tag": "",
+     "visa": "",
+     "priority": false
+    },
+    {
+     "id": "c4b566a9c117",
+     "title": "Postdoc in Artificial Intelligence, Digital Methods and Social Science",
+     "url": "https://euraxess.ec.europa.eu/jobs/483851",
+     "source": "EURAXESS",
+     "category": "academic",
+     "region": "EU",
+     "org": "",
+     "tag": "",
+     "visa": "",
+     "priority": false
+    },
+    {
+     "id": "5cd75bbc9889",
+     "title": "Postdoctoral position in symbolic automated reasoning and/or theoretical computer science",
+     "url": "https://euraxess.ec.europa.eu/jobs/483852",
+     "source": "EURAXESS",
+     "category": "academic",
+     "region": "EU",
+     "org": "",
+     "tag": "",
+     "visa": "",
+     "priority": false
+    },
+    {
+     "id": "82b6e9da11a0",
+     "title": "Postdoctorate in computational neuroscience (M/F)",
+     "url": "https://euraxess.ec.europa.eu/jobs/483853",
+     "source": "EURAXESS",
+     "category": "academic",
+     "region": "EU",
+     "org": "",
+     "tag": "",
+     "visa": "",
+     "priority": false
+    },
+    {
+     "id": "c20fc23eaab8",
+     "title": "Postdoc in statistical physics for biology (M/F)",
+     "url": "https://euraxess.ec.europa.eu/jobs/483854",
+     "source": "EURAXESS",
+     "category": "academic",
+     "region": "EU",
+     "org": "",
+     "tag": "",
+     "visa": "",
+     "priority": false
+    },
+    {
+     "id": "75a20947cdc6",
+     "title": "Postdoctoral Researcher - Are you interested in discovering how metabolism shapes stem cell aging?",
+     "url": "https://euraxess.ec.europa.eu/jobs/483714",
+     "source": "EURAXESS",
+     "category": "academic",
+     "region": "EU",
+     "org": "",
+     "tag": "",
+     "visa": "",
+     "priority": false
+    },
+    {
+     "id": "ed7460dda03b",
+     "title": "PhD Researcher in Crystal Plasticity and Uncertainty Quantification",
+     "url": "https://euraxess.ec.europa.eu/jobs/483715",
+     "source": "EURAXESS",
+     "category": "academic",
+     "region": "EU",
+     "org": "",
+     "tag": "",
+     "visa": "",
+     "priority": false
+    }
+   ]
+  },
+  {
    "date": "2026-11-29",
    "items": [
     {
@@ -3869,95 +3958,6 @@
      "priority": false
     }
    ]
-  },
-  {
-   "date": "2026-11-16",
-   "items": [
-    {
-     "id": "321a0a8e2abf",
-     "title": "Postdoctoral Researcher in Molecular Aging and Somatic Mutations",
-     "url": "https://euraxess.ec.europa.eu/jobs/480571",
-     "source": "EURAXESS",
-     "category": "academic",
-     "region": "EU",
-     "org": "",
-     "tag": "",
-     "visa": "",
-     "priority": false
-    },
-    {
-     "id": "fba92a31a7f7",
-     "title": "PhD researcher - Dynamic Safety Assurance for Autonomous Outdoor Operation",
-     "url": "https://euraxess.ec.europa.eu/jobs/480572",
-     "source": "EURAXESS",
-     "category": "academic",
-     "region": "EU",
-     "org": "",
-     "tag": "",
-     "visa": "",
-     "priority": false
-    },
-    {
-     "id": "d2519c14c177",
-     "title": "Grant Writer (f/m/x) in Bioengineering",
-     "url": "https://euraxess.ec.europa.eu/jobs/480573",
-     "source": "EURAXESS",
-     "category": "academic",
-     "region": "EU",
-     "org": "",
-     "tag": "",
-     "visa": "",
-     "priority": false
-    },
-    {
-     "id": "3037dc2f7ce4",
-     "title": "PhD in modelling and experiments on PEM electrolysis",
-     "url": "https://euraxess.ec.europa.eu/jobs/480575",
-     "source": "EURAXESS",
-     "category": "academic",
-     "region": "EU",
-     "org": "",
-     "tag": "",
-     "visa": "",
-     "priority": false
-    },
-    {
-     "id": "cc02c1e407fb",
-     "title": "Associate researcher in Experimental lung transplantation",
-     "url": "https://euraxess.ec.europa.eu/jobs/480576",
-     "source": "EURAXESS",
-     "category": "academic",
-     "region": "EU",
-     "org": "",
-     "tag": "",
-     "visa": "",
-     "priority": false
-    },
-    {
-     "id": "275a0c2b9591",
-     "title": "Ph.D. Student in the Chemical Ecology of Plant-Pollinator Interactions (M/F)",
-     "url": "https://euraxess.ec.europa.eu/jobs/480578",
-     "source": "EURAXESS",
-     "category": "academic",
-     "region": "EU",
-     "org": "",
-     "tag": "",
-     "visa": "",
-     "priority": false
-    },
-    {
-     "id": "55afece591a8",
-     "title": "Doctoral (PhD) position in Human Evolution and Developmental Gene Regulation",
-     "url": "https://euraxess.ec.europa.eu/jobs/480579",
-     "source": "EURAXESS",
-     "category": "academic",
-     "region": "EU",
-     "org": "",
-     "tag": "",
-     "visa": "",
-     "priority": false
-    }
-   ]
   }
  ],
  "seen": [
@@ -4896,6 +4896,13 @@
   "e82499328bf8",
   "f37a2864e1be",
   "faeae2360d25",
-  "fd5d4bf5940e"
+  "fd5d4bf5940e",
+  "5cd75bbc9889",
+  "75a20947cdc6",
+  "82b6e9da11a0",
+  "8734c19893db",
+  "c20fc23eaab8",
+  "c4b566a9c117",
+  "ed7460dda03b"
  ]
 }
