@@ -2,6 +2,107 @@
  "humboldt_status": "closed",
  "history": [
   {
+   "date": "2026-12-06",
+   "items": [
+    {
+     "id": "a7222a8f6fdc",
+     "title": "'Data Scientist / Research Software Developer’",
+     "url": "https://euraxess.ec.europa.eu/jobs/485496",
+     "source": "EURAXESS",
+     "category": "academic",
+     "region": "EU",
+     "org": "",
+     "tag": "",
+     "visa": "",
+     "priority": false
+    },
+    {
+     "id": "4119ca37b3fe",
+     "title": "Team Leader Crop Physiology and Cultivation",
+     "url": "https://euraxess.ec.europa.eu/jobs/485497",
+     "source": "EURAXESS",
+     "category": "academic",
+     "region": "EU",
+     "org": "",
+     "tag": "",
+     "visa": "",
+     "priority": false
+    },
+    {
+     "id": "c967b162d524",
+     "title": "Postdoctoral position in high-throughput single-molecule biophysics",
+     "url": "https://euraxess.ec.europa.eu/jobs/485499",
+     "source": "EURAXESS",
+     "category": "academic",
+     "region": "EU",
+     "org": "",
+     "tag": "",
+     "visa": "",
+     "priority": false
+    },
+    {
+     "id": "643ba9338114",
+     "title": "Senior researcher agro-economic modelling of EU Common Agricultural Policy",
+     "url": "https://euraxess.ec.europa.eu/jobs/485501",
+     "source": "EURAXESS",
+     "category": "academic",
+     "region": "EU",
+     "org": "",
+     "tag": "",
+     "visa": "",
+     "priority": false
+    },
+    {
+     "id": "b9ccd1b0ed41",
+     "title": "Researcher Microbiome Bioinformatician",
+     "url": "https://euraxess.ec.europa.eu/jobs/485502",
+     "source": "EURAXESS",
+     "category": "academic",
+     "region": "EU",
+     "org": "",
+     "tag": "",
+     "visa": "",
+     "priority": false
+    },
+    {
+     "id": "d96f3c12396e",
+     "title": "Assistant Professor in Humanitarian Studies",
+     "url": "https://euraxess.ec.europa.eu/jobs/485503",
+     "source": "EURAXESS",
+     "category": "academic",
+     "region": "EU",
+     "org": "",
+     "tag": "",
+     "visa": "",
+     "priority": false
+    },
+    {
+     "id": "f4738b205687",
+     "title": "Assistant Professor in Economics (tenure track)",
+     "url": "https://euraxess.ec.europa.eu/jobs/485504",
+     "source": "EURAXESS",
+     "category": "academic",
+     "region": "EU",
+     "org": "",
+     "tag": "",
+     "visa": "",
+     "priority": false
+    },
+    {
+     "id": "6f62ed3653df",
+     "title": "Postdoc: Molecular Movies of Photoactive Proteins with X-rays and Lasers",
+     "url": "https://euraxess.ec.europa.eu/jobs/485505",
+     "source": "EURAXESS",
+     "category": "academic",
+     "region": "EU",
+     "org": "",
+     "tag": "",
+     "visa": "",
+     "priority": false
+    }
+   ]
+  },
+  {
    "date": "2026-12-05",
    "items": [
     {
@@ -3449,299 +3550,6 @@
      "priority": false
     }
    ]
-  },
-  {
-   "date": "2026-11-21",
-   "items": [
-    {
-     "id": "sr-744000162816215",
-     "title": "Product Manager",
-     "url": "https://jobs.smartrecruiters.com/BoschGroup/744000162816215",
-     "source": "Bosch",
-     "category": "industry",
-     "region": "US",
-     "org": "Bosch",
-     "tag": "Bosch",
-     "visa": "⚠️ 비자 스폰서 여부 확인 필요",
-     "priority": true
-    },
-    {
-     "id": "sr-744000162788569",
-     "title": "Chief Expert Robotics",
-     "url": "https://jobs.smartrecruiters.com/BoschGroup/744000162788569",
-     "source": "Bosch",
-     "category": "industry",
-     "region": "US",
-     "org": "Bosch",
-     "tag": "Bosch",
-     "visa": "⚠️ 비자 스폰서 여부 확인 필요",
-     "priority": true
-    },
-    {
-     "id": "sr-744000162770449",
-     "title": "(F/N/H): Directeur Marketing Power Tools France (SL2)",
-     "url": "https://jobs.smartrecruiters.com/BoschGroup/744000162770449",
-     "source": "Bosch",
-     "category": "industry",
-     "region": "FR",
-     "org": "Bosch",
-     "tag": "Bosch",
-     "visa": "",
-     "priority": true
-    },
-    {
-     "id": "sr-744000162762479",
-     "title": "Enterprise Architect (w/m/div.)",
-     "url": "https://jobs.smartrecruiters.com/BoschGroup/744000162762479",
-     "source": "Bosch",
-     "category": "industry",
-     "region": "DE",
-     "org": "Bosch",
-     "tag": "Bosch",
-     "visa": "",
-     "priority": true
-    },
-    {
-     "id": "sr-744000162756131",
-     "title": "Junior Management Program – Manufacturing – PS",
-     "url": "https://jobs.smartrecruiters.com/BoschGroup/744000162756131",
-     "source": "Bosch",
-     "category": "industry",
-     "region": "US",
-     "org": "Bosch",
-     "tag": "Bosch",
-     "visa": "⚠️ 비자 스폰서 여부 확인 필요",
-     "priority": true
-    },
-    {
-     "id": "sr-744000162754829",
-     "title": "Junior Management Program – HR – Corporate",
-     "url": "https://jobs.smartrecruiters.com/BoschGroup/744000162754829",
-     "source": "Bosch",
-     "category": "industry",
-     "region": "US",
-     "org": "Bosch",
-     "tag": "Bosch",
-     "visa": "⚠️ 비자 스폰서 여부 확인 필요",
-     "priority": true
-    },
-    {
-     "id": "sr-744000162720109",
-     "title": "Privacy Counsel (f/m)",
-     "url": "https://jobs.smartrecruiters.com/BoschGroup/744000162720109",
-     "source": "Bosch",
-     "category": "industry",
-     "region": "PL",
-     "org": "Bosch",
-     "tag": "Bosch",
-     "visa": "",
-     "priority": true
-    },
-    {
-     "id": "sr-744000162715559",
-     "title": "Centralist Meldkamer | Bosch Remote & Monitoring Services",
-     "url": "https://jobs.smartrecruiters.com/BoschGroup/744000162715559",
-     "source": "Bosch",
-     "category": "industry",
-     "region": "NL",
-     "org": "Bosch",
-     "tag": "Bosch",
-     "visa": "",
-     "priority": true
-    },
-    {
-     "id": "sr-744000162705939",
-     "title": "Distribution, Demand and Supply Planning Specialist",
-     "url": "https://jobs.smartrecruiters.com/BoschGroup/744000162705939",
-     "source": "Bosch",
-     "category": "industry",
-     "region": "PL",
-     "org": "Bosch",
-     "tag": "Bosch",
-     "visa": "",
-     "priority": true
-    },
-    {
-     "id": "sr-744000162677319",
-     "title": "Business Owner NEXOSPACE Energy Manager (w/m/div.)",
-     "url": "https://jobs.smartrecruiters.com/BoschGroup/744000162677319",
-     "source": "Bosch",
-     "category": "industry",
-     "region": "DE",
-     "org": "Bosch",
-     "tag": "Bosch",
-     "visa": "",
-     "priority": true
-    },
-    {
-     "id": "sr-744000162714749",
-     "title": "Facharbeiter im Bereich Wärmebehandlung (w/m/div.)",
-     "url": "https://jobs.smartrecruiters.com/BoschGroup/744000162714749",
-     "source": "Bosch",
-     "category": "industry",
-     "region": "DE",
-     "org": "Bosch",
-     "tag": "Bosch",
-     "visa": "",
-     "priority": true
-    },
-    {
-     "id": "58f4985cb546",
-     "title": "Research Associate / Senior Research Associate in Thermal Management of Semiconductor Devices",
-     "url": "https://www.jobs.ac.uk/job/DTS492/research-associate-senior-research-associate-in-thermal-management-of-semiconductor-devices",
-     "source": "jobs.ac.uk",
-     "category": "academic",
-     "region": "UK",
-     "org": "",
-     "tag": "",
-     "visa": "",
-     "priority": true
-    },
-    {
-     "id": "84c8265970f8",
-     "title": "PhD Scholarship in Thermal Management of Electric Vehicle Batteries and Charging Systems for Ultra-Fast Charging",
-     "url": "https://www.jobs.ac.uk/job/DTS637/phd-scholarship-in-thermal-management-of-electric-vehicle-batteries-and-charging-systems-for-ultra-fast-charging",
-     "source": "jobs.ac.uk",
-     "category": "academic",
-     "region": "UK",
-     "org": "",
-     "tag": "",
-     "visa": "",
-     "priority": true
-    },
-    {
-     "id": "a599149eda13",
-     "title": "Senior Specialist – Research Engineer in the Biobank Research Group",
-     "url": "https://euraxess.ec.europa.eu/jobs/482041",
-     "source": "EURAXESS",
-     "category": "academic",
-     "region": "EU",
-     "org": "",
-     "tag": "",
-     "visa": "",
-     "priority": false
-    },
-    {
-     "id": "96df4e0fe34e",
-     "title": "Public Notice for Employment Contract_PROJECT2026.6.MIT Portugal _1",
-     "url": "https://euraxess.ec.europa.eu/jobs/482042",
-     "source": "EURAXESS",
-     "category": "academic",
-     "region": "EU",
-     "org": "",
-     "tag": "",
-     "visa": "",
-     "priority": false
-    },
-    {
-     "id": "7f1849627696",
-     "title": "Research Assistant or Research Fellow in Resilient Timing Systems",
-     "url": "https://euraxess.ec.europa.eu/jobs/482040",
-     "source": "EURAXESS",
-     "category": "academic",
-     "region": "EU",
-     "org": "",
-     "tag": "",
-     "visa": "",
-     "priority": false
-    },
-    {
-     "id": "d0f7d997c569",
-     "title": "Research Fellow in Smart Polymer Electrospray Propulsion",
-     "url": "https://euraxess.ec.europa.eu/jobs/482039",
-     "source": "EURAXESS",
-     "category": "academic",
-     "region": "EU",
-     "org": "",
-     "tag": "",
-     "visa": "",
-     "priority": false
-    },
-    {
-     "id": "df57e1d56128",
-     "title": "NOTICE OF CALL FOR APPLICATIONS | NOVAFCTBI | BI NOVATWIN",
-     "url": "https://euraxess.ec.europa.eu/jobs/482037",
-     "source": "EURAXESS",
-     "category": "academic",
-     "region": "EU",
-     "org": "",
-     "tag": "",
-     "visa": "",
-     "priority": false
-    },
-    {
-     "id": "e59366660305",
-     "title": "Human Resources Officer - Payroll & Personnel Administration",
-     "url": "https://euraxess.ec.europa.eu/jobs/482038",
-     "source": "EURAXESS",
-     "category": "academic",
-     "region": "EU",
-     "org": "",
-     "tag": "",
-     "visa": "",
-     "priority": false
-    },
-    {
-     "id": "d6be3300e197",
-     "title": "Research Grant – “A Global Optical Network: seamless integration of Fiber and SatCom” Project",
-     "url": "https://euraxess.ec.europa.eu/jobs/482035",
-     "source": "EURAXESS",
-     "category": "academic",
-     "region": "EU",
-     "org": "",
-     "tag": "",
-     "visa": "",
-     "priority": false
-    },
-    {
-     "id": "2b110521392a",
-     "title": "NOTICE: 28960/2026/2 | INV.JUN.22.2026-DEC | JUNIOR RESEARCH | CIVIL ENGINEERING",
-     "url": "https://euraxess.ec.europa.eu/jobs/482032",
-     "source": "EURAXESS",
-     "category": "academic",
-     "region": "EU",
-     "org": "",
-     "tag": "",
-     "visa": "",
-     "priority": false
-    },
-    {
-     "id": "2e600c4d8e44",
-     "title": "Postdoctoral researcher EN",
-     "url": "https://euraxess.ec.europa.eu/jobs/482031",
-     "source": "EURAXESS",
-     "category": "academic",
-     "region": "EU",
-     "org": "",
-     "tag": "",
-     "visa": "",
-     "priority": false
-    },
-    {
-     "id": "13187c0681f9",
-     "title": "Research Assistant in thermal demand forecasting",
-     "url": "https://www.jobs.ac.uk/job/DTS700/research-assistant-in-thermal-demand-forecasting",
-     "source": "jobs.ac.uk",
-     "category": "academic",
-     "region": "UK",
-     "org": "",
-     "tag": "",
-     "visa": "",
-     "priority": false
-    },
-    {
-     "id": "54e3e1d0853c",
-     "title": "Research Associate in building performance and thermal demand mapping",
-     "url": "https://www.jobs.ac.uk/job/DTS688/research-associate-in-building-performance-and-thermal-demand-mapping",
-     "source": "jobs.ac.uk",
-     "category": "academic",
-     "region": "UK",
-     "org": "",
-     "tag": "",
-     "visa": "",
-     "priority": false
-    }
-   ]
   }
  ],
  "seen": [
@@ -4815,6 +4623,14 @@
   "sr-744000165292569",
   "sr-744000165298528",
   "sr-744000165317827",
-  "sr-744000165328699"
+  "sr-744000165328699",
+  "4119ca37b3fe",
+  "643ba9338114",
+  "6f62ed3653df",
+  "a7222a8f6fdc",
+  "b9ccd1b0ed41",
+  "c967b162d524",
+  "d96f3c12396e",
+  "f4738b205687"
  ]
 }
