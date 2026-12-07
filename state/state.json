@@ -2,6 +2,143 @@
  "humboldt_status": "closed",
  "history": [
   {
+   "date": "2026-12-07",
+   "items": [
+    {
+     "id": "sr-744000165671009",
+     "title": "Director of Human Resources",
+     "url": "https://jobs.smartrecruiters.com/BoschGroup/744000165671009",
+     "source": "Bosch",
+     "category": "industry",
+     "region": "US",
+     "org": "Bosch",
+     "tag": "Bosch",
+     "visa": "⚠️ 비자 스폰서 여부 확인 필요",
+     "priority": true
+    },
+    {
+     "id": "sr-744000165667954",
+     "title": "大客户经理Key Account Manager_EM",
+     "url": "https://jobs.smartrecruiters.com/BoschGroup/744000165667954",
+     "source": "Bosch",
+     "category": "industry",
+     "region": "DE",
+     "org": "Bosch",
+     "tag": "Bosch",
+     "visa": "",
+     "priority": true
+    },
+    {
+     "id": "c62b81cca541",
+     "title": "PhD In Multi-Physics Modelling of Atrial Fibrillation and Thrombus Formation",
+     "url": "https://euraxess.ec.europa.eu/jobs/485623",
+     "source": "EURAXESS",
+     "category": "academic",
+     "region": "EU",
+     "org": "",
+     "tag": "",
+     "visa": "",
+     "priority": false
+    },
+    {
+     "id": "231193de3b1f",
+     "title": "PhD in Probes and imaging workflows for super-resolution analysis of biological and synthetic nanoparticles",
+     "url": "https://euraxess.ec.europa.eu/jobs/485624",
+     "source": "EURAXESS",
+     "category": "academic",
+     "region": "EU",
+     "org": "",
+     "tag": "",
+     "visa": "",
+     "priority": false
+    },
+    {
+     "id": "835f6d559ffc",
+     "title": "PhD in Super-Resolution microscopy of clinical biopsies for AI-driven precision medicine",
+     "url": "https://euraxess.ec.europa.eu/jobs/485625",
+     "source": "EURAXESS",
+     "category": "academic",
+     "region": "EU",
+     "org": "",
+     "tag": "",
+     "visa": "",
+     "priority": false
+    },
+    {
+     "id": "943676b63482",
+     "title": "PhD on Hardware-Accelerated Edge AI",
+     "url": "https://euraxess.ec.europa.eu/jobs/485626",
+     "source": "EURAXESS",
+     "category": "academic",
+     "region": "EU",
+     "org": "",
+     "tag": "",
+     "visa": "",
+     "priority": false
+    },
+    {
+     "id": "a3f790ea49ec",
+     "title": "Researcher in Testflow integration",
+     "url": "https://euraxess.ec.europa.eu/jobs/485627",
+     "source": "EURAXESS",
+     "category": "academic",
+     "region": "EU",
+     "org": "",
+     "tag": "",
+     "visa": "",
+     "priority": false
+    },
+    {
+     "id": "ba72039b01fe",
+     "title": "PhD in Hybrid Observers for Neuromorphic and High-Performance State Estimation",
+     "url": "https://euraxess.ec.europa.eu/jobs/485628",
+     "source": "EURAXESS",
+     "category": "academic",
+     "region": "EU",
+     "org": "",
+     "tag": "",
+     "visa": "",
+     "priority": false
+    },
+    {
+     "id": "25e3d304c969",
+     "title": "Research assistant in infectious disease epidemiology",
+     "url": "https://euraxess.ec.europa.eu/jobs/485629",
+     "source": "EURAXESS",
+     "category": "academic",
+     "region": "EU",
+     "org": "",
+     "tag": "",
+     "visa": "",
+     "priority": false
+    },
+    {
+     "id": "81c03b29276d",
+     "title": "Postdoc in Computational Biology and Machine Learning",
+     "url": "https://euraxess.ec.europa.eu/jobs/485630",
+     "source": "EURAXESS",
+     "category": "academic",
+     "region": "EU",
+     "org": "",
+     "tag": "",
+     "visa": "",
+     "priority": false
+    },
+    {
+     "id": "55e58fe2592a",
+     "title": "Postdoctoral Researcher in Experimental Neurodegeneration",
+     "url": "https://euraxess.ec.europa.eu/jobs/485631",
+     "source": "EURAXESS",
+     "category": "academic",
+     "region": "EU",
+     "org": "",
+     "tag": "",
+     "visa": "",
+     "priority": false
+    }
+   ]
+  },
+  {
    "date": "2026-12-06",
    "items": [
     {
@@ -3437,119 +3574,6 @@
      "priority": false
     }
    ]
-  },
-  {
-   "date": "2026-11-22",
-   "items": [
-    {
-     "id": "0766982f4fff",
-     "title": "Chercheur-e post-doctorant-e - UFR SHA (27888)",
-     "url": "https://euraxess.ec.europa.eu/jobs/482066",
-     "source": "EURAXESS",
-     "category": "academic",
-     "region": "EU",
-     "org": "",
-     "tag": "",
-     "visa": "",
-     "priority": false
-    },
-    {
-     "id": "aefdcd7f58d7",
-     "title": "Atomically Engineered Interfaces for Flexible Nanostructured Magnetoelectric Systems (ALPINE)",
-     "url": "https://euraxess.ec.europa.eu/jobs/482067",
-     "source": "EURAXESS",
-     "category": "academic",
-     "region": "EU",
-     "org": "",
-     "tag": "",
-     "visa": "",
-     "priority": false
-    },
-    {
-     "id": "654f6f152ce7",
-     "title": "PhD scholarship on Casimir Polder force measurement in silicon nanostructures",
-     "url": "https://euraxess.ec.europa.eu/jobs/482068",
-     "source": "EURAXESS",
-     "category": "academic",
-     "region": "EU",
-     "org": "",
-     "tag": "",
-     "visa": "",
-     "priority": false
-    },
-    {
-     "id": "0721e3fe6ab2",
-     "title": "Assistant Professor in History and Philosophy of the Life Sciences",
-     "url": "https://euraxess.ec.europa.eu/jobs/482070",
-     "source": "EURAXESS",
-     "category": "academic",
-     "region": "EU",
-     "org": "",
-     "tag": "",
-     "visa": "",
-     "priority": false
-    },
-    {
-     "id": "8ce6f7973a1f",
-     "title": "Postdoctoral Researcher: Leadership, AI and the Future of Work",
-     "url": "https://euraxess.ec.europa.eu/jobs/482071",
-     "source": "EURAXESS",
-     "category": "academic",
-     "region": "EU",
-     "org": "",
-     "tag": "",
-     "visa": "",
-     "priority": false
-    },
-    {
-     "id": "aa2238434960",
-     "title": "Lecturer in Artificial Intelligence",
-     "url": "https://euraxess.ec.europa.eu/jobs/482072",
-     "source": "EURAXESS",
-     "category": "academic",
-     "region": "EU",
-     "org": "",
-     "tag": "",
-     "visa": "",
-     "priority": false
-    },
-    {
-     "id": "c95dd37ab7ab",
-     "title": "Postdoc/researcher (m/f/x)",
-     "url": "https://euraxess.ec.europa.eu/jobs/482073",
-     "source": "EURAXESS",
-     "category": "academic",
-     "region": "EU",
-     "org": "",
-     "tag": "",
-     "visa": "",
-     "priority": false
-    },
-    {
-     "id": "783953d2bbef",
-     "title": "Marine Ecotoxicologist",
-     "url": "https://euraxess.ec.europa.eu/jobs/482074",
-     "source": "EURAXESS",
-     "category": "academic",
-     "region": "EU",
-     "org": "",
-     "tag": "",
-     "visa": "",
-     "priority": false
-    },
-    {
-     "id": "99204e116ea2",
-     "title": "Postdoc in Fundamentals of hydration reactions in cement-ferrous slag systems - experimental studies",
-     "url": "https://euraxess.ec.europa.eu/jobs/482075",
-     "source": "EURAXESS",
-     "category": "academic",
-     "region": "EU",
-     "org": "",
-     "tag": "",
-     "visa": "",
-     "priority": false
-    }
-   ]
   }
  ],
  "seen": [
@@ -4631,6 +4655,17 @@
   "b9ccd1b0ed41",
   "c967b162d524",
   "d96f3c12396e",
-  "f4738b205687"
+  "f4738b205687",
+  "231193de3b1f",
+  "25e3d304c969",
+  "55e58fe2592a",
+  "81c03b29276d",
+  "835f6d559ffc",
+  "943676b63482",
+  "a3f790ea49ec",
+  "ba72039b01fe",
+  "c62b81cca541",
+  "sr-744000165667954",
+  "sr-744000165671009"
  ]
 }
