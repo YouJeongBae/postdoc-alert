@@ -2,6 +2,131 @@
  "humboldt_status": "open",
  "history": [
   {
+   "date": "2026-12-21",
+   "items": [
+    {
+     "id": "3f1356558289",
+     "title": "Postdoctoral researcher in electrolyte and materials studies for LMFP batteries",
+     "url": "https://euraxess.ec.europa.eu/jobs/489020",
+     "source": "EURAXESS",
+     "category": "academic",
+     "region": "EU",
+     "org": "",
+     "tag": "",
+     "visa": "",
+     "priority": false
+    },
+    {
+     "id": "9b3f8d962be3",
+     "title": "PhD researcher in International and European Law",
+     "url": "https://euraxess.ec.europa.eu/jobs/489021",
+     "source": "EURAXESS",
+     "category": "academic",
+     "region": "EU",
+     "org": "",
+     "tag": "",
+     "visa": "",
+     "priority": false
+    },
+    {
+     "id": "cac83c624520",
+     "title": "Research assistant in immunology: immunodeficiency and cancer predisposition",
+     "url": "https://euraxess.ec.europa.eu/jobs/489022",
+     "source": "EURAXESS",
+     "category": "academic",
+     "region": "EU",
+     "org": "",
+     "tag": "",
+     "visa": "",
+     "priority": false
+    },
+    {
+     "id": "5bbd31d273df",
+     "title": "Postdoctoral Researcher in Number Theory & Arithmetic Geometry",
+     "url": "https://euraxess.ec.europa.eu/jobs/489023",
+     "source": "EURAXESS",
+     "category": "academic",
+     "region": "EU",
+     "org": "",
+     "tag": "",
+     "visa": "",
+     "priority": false
+    },
+    {
+     "id": "ac17209abf99",
+     "title": "Postdoctoral Researcher in Bioinformatics – The Y chromosome and piRNAs",
+     "url": "https://euraxess.ec.europa.eu/jobs/489024",
+     "source": "EURAXESS",
+     "category": "academic",
+     "region": "EU",
+     "org": "",
+     "tag": "",
+     "visa": "",
+     "priority": false
+    },
+    {
+     "id": "bd992df48adf",
+     "title": "Postdoc in Artificial Intelligence and Machine Learning for Clinical Decision Support (re-advertisement)",
+     "url": "https://euraxess.ec.europa.eu/jobs/489025",
+     "source": "EURAXESS",
+     "category": "academic",
+     "region": "EU",
+     "org": "",
+     "tag": "",
+     "visa": "",
+     "priority": false
+    },
+    {
+     "id": "f35f1f7a0fe9",
+     "title": "Postdoctoral scholarship (2 years) within 3D X-ray characterisation of biochar for sustainable phosphorus recycling",
+     "url": "https://euraxess.ec.europa.eu/jobs/489026",
+     "source": "EURAXESS",
+     "category": "academic",
+     "region": "EU",
+     "org": "",
+     "tag": "",
+     "visa": "",
+     "priority": false
+    },
+    {
+     "id": "6da0163c3131",
+     "title": "Researcher in History of Knowledge",
+     "url": "https://euraxess.ec.europa.eu/jobs/489027",
+     "source": "EURAXESS",
+     "category": "academic",
+     "region": "EU",
+     "org": "",
+     "tag": "",
+     "visa": "",
+     "priority": false
+    },
+    {
+     "id": "679ff8494151",
+     "title": "Postdoctoral researcher within analysis of sensory information richness in artificial biotissue",
+     "url": "https://euraxess.ec.europa.eu/jobs/489028",
+     "source": "EURAXESS",
+     "category": "academic",
+     "region": "EU",
+     "org": "",
+     "tag": "",
+     "visa": "",
+     "priority": false
+    },
+    {
+     "id": "3ba161826794",
+     "title": "2-5 PhD-candidate positions in Social Work",
+     "url": "https://euraxess.ec.europa.eu/jobs/489029",
+     "source": "EURAXESS",
+     "category": "academic",
+     "region": "EU",
+     "org": "",
+     "tag": "",
+     "visa": "",
+     "priority": false
+    }
+   ]
+  },
+  {
    "date": "2026-12-20",
    "items": [
     {
@@ -4073,107 +4198,6 @@
      "priority": false
     }
    ]
-  },
-  {
-   "date": "2026-12-06",
-   "items": [
-    {
-     "id": "a7222a8f6fdc",
-     "title": "'Data Scientist / Research Software Developer’",
-     "url": "https://euraxess.ec.europa.eu/jobs/485496",
-     "source": "EURAXESS",
-     "category": "academic",
-     "region": "EU",
-     "org": "",
-     "tag": "",
-     "visa": "",
-     "priority": false
-    },
-    {
-     "id": "4119ca37b3fe",
-     "title": "Team Leader Crop Physiology and Cultivation",
-     "url": "https://euraxess.ec.europa.eu/jobs/485497",
-     "source": "EURAXESS",
-     "category": "academic",
-     "region": "EU",
-     "org": "",
-     "tag": "",
-     "visa": "",
-     "priority": false
-    },
-    {
-     "id": "c967b162d524",
-     "title": "Postdoctoral position in high-throughput single-molecule biophysics",
-     "url": "https://euraxess.ec.europa.eu/jobs/485499",
-     "source": "EURAXESS",
-     "category": "academic",
-     "region": "EU",
-     "org": "",
-     "tag": "",
-     "visa": "",
-     "priority": false
-    },
-    {
-     "id": "643ba9338114",
-     "title": "Senior researcher agro-economic modelling of EU Common Agricultural Policy",
-     "url": "https://euraxess.ec.europa.eu/jobs/485501",
-     "source": "EURAXESS",
-     "category": "academic",
-     "region": "EU",
-     "org": "",
-     "tag": "",
-     "visa": "",
-     "priority": false
-    },
-    {
-     "id": "b9ccd1b0ed41",
-     "title": "Researcher Microbiome Bioinformatician",
-     "url": "https://euraxess.ec.europa.eu/jobs/485502",
-     "source": "EURAXESS",
-     "category": "academic",
-     "region": "EU",
-     "org": "",
-     "tag": "",
-     "visa": "",
-     "priority": false
-    },
-    {
-     "id": "d96f3c12396e",
-     "title": "Assistant Professor in Humanitarian Studies",
-     "url": "https://euraxess.ec.europa.eu/jobs/485503",
-     "source": "EURAXESS",
-     "category": "academic",
-     "region": "EU",
-     "org": "",
-     "tag": "",
-     "visa": "",
-     "priority": false
-    },
-    {
-     "id": "f4738b205687",
-     "title": "Assistant Professor in Economics (tenure track)",
-     "url": "https://euraxess.ec.europa.eu/jobs/485504",
-     "source": "EURAXESS",
-     "category": "academic",
-     "region": "EU",
-     "org": "",
-     "tag": "",
-     "visa": "",
-     "priority": false
-    },
-    {
-     "id": "6f62ed3653df",
-     "title": "Postdoc: Molecular Movies of Photoactive Proteins with X-rays and Lasers",
-     "url": "https://euraxess.ec.europa.eu/jobs/485505",
-     "source": "EURAXESS",
-     "category": "academic",
-     "region": "EU",
-     "org": "",
-     "tag": "",
-     "visa": "",
-     "priority": false
-    }
-   ]
   }
  ],
  "seen": [
@@ -5639,6 +5663,16 @@
   "82dd10c1a4a8",
   "9d6f74421eb2",
   "d4bb077ec96a",
-  "f1a051546a04"
+  "f1a051546a04",
+  "3ba161826794",
+  "3f1356558289",
+  "5bbd31d273df",
+  "679ff8494151",
+  "6da0163c3131",
+  "9b3f8d962be3",
+  "ac17209abf99",
+  "bd992df48adf",
+  "cac83c624520",
+  "f35f1f7a0fe9"
  ]
 }
