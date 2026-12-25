@@ -2,6 +2,95 @@
  "humboldt_status": "open",
  "history": [
   {
+   "date": "2026-12-25",
+   "items": [
+    {
+     "id": "825705b36139",
+     "title": "Chercheur-e post-doctorant-e Hématopoïèse clonale et vascularite",
+     "url": "https://euraxess.ec.europa.eu/jobs/490434",
+     "source": "EURAXESS",
+     "category": "academic",
+     "region": "EU",
+     "org": "",
+     "tag": "",
+     "visa": "",
+     "priority": false
+    },
+    {
+     "id": "58aad7cdb3ff",
+     "title": "International scope for the recruitment of 1(one) assistant research for the Disciplinary Area Intelligent Cyberphysical Systems",
+     "url": "https://euraxess.ec.europa.eu/jobs/490432",
+     "source": "EURAXESS",
+     "category": "academic",
+     "region": "EU",
+     "org": "",
+     "tag": "",
+     "visa": "",
+     "priority": false
+    },
+    {
+     "id": "2f0f4e8320c5",
+     "title": "Senior Instructor at Department of Pharmacology and Toxicology",
+     "url": "https://euraxess.ec.europa.eu/jobs/490431",
+     "source": "EURAXESS",
+     "category": "academic",
+     "region": "EU",
+     "org": "",
+     "tag": "",
+     "visa": "",
+     "priority": false
+    },
+    {
+     "id": "c904bed5c691",
+     "title": "Expert Advisor at Department of Anatomy, Histology and Embriology",
+     "url": "https://euraxess.ec.europa.eu/jobs/490430",
+     "source": "EURAXESS",
+     "category": "academic",
+     "region": "EU",
+     "org": "",
+     "tag": "",
+     "visa": "",
+     "priority": false
+    },
+    {
+     "id": "c7bcac9c6c35",
+     "title": "EF, Researcher on the project »FAIRGENs«",
+     "url": "https://euraxess.ec.europa.eu/jobs/490428",
+     "source": "EURAXESS",
+     "category": "academic",
+     "region": "EU",
+     "org": "",
+     "tag": "",
+     "visa": "",
+     "priority": false
+    },
+    {
+     "id": "f44607d5c481",
+     "title": "Lecturer in Portuguese Literature",
+     "url": "https://euraxess.ec.europa.eu/jobs/490427",
+     "source": "EURAXESS",
+     "category": "academic",
+     "region": "EU",
+     "org": "",
+     "tag": "",
+     "visa": "",
+     "priority": false
+    },
+    {
+     "id": "a74f6314117c",
+     "title": "Doktorandplats i freds- och utvecklingsforskning med fokus på mänskliga rättigheter i åtgärder mot transnationell organiserad brottslighet",
+     "url": "https://euraxess.ec.europa.eu/jobs/489990",
+     "source": "EURAXESS",
+     "category": "academic",
+     "region": "EU",
+     "org": "",
+     "tag": "",
+     "visa": "",
+     "priority": false
+    }
+   ]
+  },
+  {
    "date": "2026-12-24",
    "items": [
     {
@@ -3785,407 +3874,6 @@
      "priority": false
     }
    ]
-  },
-  {
-   "date": "2026-12-10",
-   "items": [
-    {
-     "id": "sr-744000166415329",
-     "title": "Channel Sales Manager - Bosch Power Tools 100% (w/m/div.) REF300874Z",
-     "url": "https://jobs.smartrecruiters.com/BoschGroup/744000166415329",
-     "source": "Bosch",
-     "category": "industry",
-     "region": "CH",
-     "org": "Bosch",
-     "tag": "Bosch",
-     "visa": "",
-     "priority": true
-    },
-    {
-     "id": "sr-744000166378899",
-     "title": "Department Assistant",
-     "url": "https://jobs.smartrecruiters.com/BoschGroup/744000166378899",
-     "source": "Bosch",
-     "category": "industry",
-     "region": "HU",
-     "org": "Bosch",
-     "tag": "Bosch",
-     "visa": "",
-     "priority": true
-    },
-    {
-     "id": "sr-744000166314119",
-     "title": "Global Key Account Manager- Caterpillar",
-     "url": "https://jobs.smartrecruiters.com/BoschGroup/744000166314119",
-     "source": "Bosch",
-     "category": "industry",
-     "region": "US",
-     "org": "Bosch",
-     "tag": "Bosch",
-     "visa": "⚠️ 비자 스폰서 여부 확인 필요",
-     "priority": true
-    },
-    {
-     "id": "sr-744000166297430",
-     "title": "Applications Engineer, Sr.",
-     "url": "https://jobs.smartrecruiters.com/BoschGroup/744000166297430",
-     "source": "Bosch",
-     "category": "industry",
-     "region": "US",
-     "org": "Bosch",
-     "tag": "Bosch",
-     "visa": "⚠️ 비자 스폰서 여부 확인 필요",
-     "priority": true
-    },
-    {
-     "id": "sr-744000166292352",
-     "title": "Set Up Operator - Grinding 1st shift",
-     "url": "https://jobs.smartrecruiters.com/BoschGroup/744000166292352",
-     "source": "Bosch",
-     "category": "industry",
-     "region": "US",
-     "org": "Bosch",
-     "tag": "Bosch",
-     "visa": "⚠️ 비자 스폰서 여부 확인 필요",
-     "priority": true
-    },
-    {
-     "id": "sr-744000166286119",
-     "title": "Projektplaner (w/m/div.)",
-     "url": "https://jobs.smartrecruiters.com/BoschGroup/744000166286119",
-     "source": "Bosch",
-     "category": "industry",
-     "region": "DE",
-     "org": "Bosch",
-     "tag": "Bosch",
-     "visa": "",
-     "priority": true
-    },
-    {
-     "id": "sr-744000166275349",
-     "title": "Service Material Handler Receiving",
-     "url": "https://jobs.smartrecruiters.com/BoschGroup/744000166275349",
-     "source": "Bosch",
-     "category": "industry",
-     "region": "US",
-     "org": "Bosch",
-     "tag": "Bosch",
-     "visa": "⚠️ 비자 스폰서 여부 확인 필요",
-     "priority": true
-    },
-    {
-     "id": "sr-744000166268159",
-     "title": "Scalable Firmware Update Systems Intern",
-     "url": "https://jobs.smartrecruiters.com/BoschGroup/744000166268159",
-     "source": "Bosch",
-     "category": "industry",
-     "region": "US",
-     "org": "Bosch",
-     "tag": "Bosch",
-     "visa": "⚠️ 비자 스폰서 여부 확인 필요",
-     "priority": true
-    },
-    {
-     "id": "sr-744000166267649",
-     "title": "Design Engineer",
-     "url": "https://jobs.smartrecruiters.com/BoschGroup/744000166267649",
-     "source": "Bosch",
-     "category": "industry",
-     "region": "US",
-     "org": "Bosch",
-     "tag": "Bosch",
-     "visa": "⚠️ 비자 스폰서 여부 확인 필요",
-     "priority": true
-    },
-    {
-     "id": "sr-744000166236929",
-     "title": "Core Buyer– Remanufacturing (Rotating Machines)",
-     "url": "https://jobs.smartrecruiters.com/BoschGroup/744000166236929",
-     "source": "Bosch",
-     "category": "industry",
-     "region": "US",
-     "org": "Bosch",
-     "tag": "Bosch",
-     "visa": "⚠️ 비자 스폰서 여부 확인 필요",
-     "priority": true
-    },
-    {
-     "id": "sr-744000166219056",
-     "title": "Bosch Management Consulting Innovation: Consultant, Go-to-Market Practice (f/m/div)",
-     "url": "https://jobs.smartrecruiters.com/BoschGroup/744000166219056",
-     "source": "Bosch",
-     "category": "industry",
-     "region": "DE",
-     "org": "Bosch",
-     "tag": "Bosch",
-     "visa": "",
-     "priority": true
-    },
-    {
-     "id": "sr-744000166219069",
-     "title": "Director Consulting: Business Strategy, Innovation & New Technologies (f/m/div.)",
-     "url": "https://jobs.smartrecruiters.com/BoschGroup/744000166219069",
-     "source": "Bosch",
-     "category": "industry",
-     "region": "DE",
-     "org": "Bosch",
-     "tag": "Bosch",
-     "visa": "",
-     "priority": true
-    },
-    {
-     "id": "sr-744000166214319",
-     "title": "Enterprise Architect (w/m/div.)",
-     "url": "https://jobs.smartrecruiters.com/BoschGroup/744000166214319",
-     "source": "Bosch",
-     "category": "industry",
-     "region": "DE",
-     "org": "Bosch",
-     "tag": "Bosch",
-     "visa": "",
-     "priority": true
-    },
-    {
-     "id": "sr-744000166381749",
-     "title": "TGA Planer Heiztechnik für den Buderus Vertriebsbereich Nord (w/m/div.)",
-     "url": "https://jobs.smartrecruiters.com/BoschGroup/744000166381749",
-     "source": "Bosch",
-     "category": "industry",
-     "region": "DE",
-     "org": "Bosch",
-     "tag": "Bosch",
-     "visa": "",
-     "priority": true
-    },
-    {
-     "id": "sr-744000166380989",
-     "title": "TGA Planer Heiztechnik für den Buderus Vertriebsbereich Ost (w/m/div.)",
-     "url": "https://jobs.smartrecruiters.com/BoschGroup/744000166380989",
-     "source": "Bosch",
-     "category": "industry",
-     "region": "DE",
-     "org": "Bosch",
-     "tag": "Bosch",
-     "visa": "",
-     "priority": true
-    },
-    {
-     "id": "sr-744000166313390",
-     "title": "Warehouse Clerk (1st Shift)",
-     "url": "https://jobs.smartrecruiters.com/BoschGroup/744000166313390",
-     "source": "Bosch",
-     "category": "industry",
-     "region": "US",
-     "org": "Bosch",
-     "tag": "Bosch",
-     "visa": "⚠️ 비자 스폰서 여부 확인 필요",
-     "priority": true
-    },
-    {
-     "id": "sr-744000166260739",
-     "title": "Controls Technician - Pay $35.48/hr - $48.73/hr plus shift differential on off-shift",
-     "url": "https://jobs.smartrecruiters.com/BoschGroup/744000166260739",
-     "source": "Bosch",
-     "category": "industry",
-     "region": "US",
-     "org": "Bosch",
-     "tag": "Bosch",
-     "visa": "⚠️ 비자 스폰서 여부 확인 필요",
-     "priority": true
-    },
-    {
-     "id": "sr-744000166259981",
-     "title": "Maintenance Technician - Pay $32.14/hr - $42.88/hr plus shift differential on off-shift",
-     "url": "https://jobs.smartrecruiters.com/BoschGroup/744000166259981",
-     "source": "Bosch",
-     "category": "industry",
-     "region": "US",
-     "org": "Bosch",
-     "tag": "Bosch",
-     "visa": "⚠️ 비자 스폰서 여부 확인 필요",
-     "priority": true
-    },
-    {
-     "id": "sr-744000166246589",
-     "title": "On-Site Technician Hiring Event December 16th, 2026",
-     "url": "https://jobs.smartrecruiters.com/BoschGroup/744000166246589",
-     "source": "Bosch",
-     "category": "industry",
-     "region": "US",
-     "org": "Bosch",
-     "tag": "Bosch",
-     "visa": "⚠️ 비자 스폰서 여부 확인 필요",
-     "priority": true
-    },
-    {
-     "id": "sr-744000166208549",
-     "title": "Nachwuchsprogramm im kaufmännischen Bereich (w/m/div.)",
-     "url": "https://jobs.smartrecruiters.com/BoschGroup/744000166208549",
-     "source": "Bosch",
-     "category": "industry",
-     "region": "DE",
-     "org": "Bosch",
-     "tag": "Bosch",
-     "visa": "",
-     "priority": true
-    },
-    {
-     "id": "sr-744000166184824",
-     "title": "Graduate Specialist Program (GSP) im technischen Bereich (w/m/div.)",
-     "url": "https://jobs.smartrecruiters.com/BoschGroup/744000166184824",
-     "source": "Bosch",
-     "category": "industry",
-     "region": "DE",
-     "org": "Bosch",
-     "tag": "Bosch",
-     "visa": "",
-     "priority": true
-    },
-    {
-     "id": "sr-744000166160148",
-     "title": "Fachkraft im Operativen Betrieb der Alarmempfangsstelle/Monitoring Center (m/w/d)",
-     "url": "https://jobs.smartrecruiters.com/BoschGroup/744000166160148",
-     "source": "Bosch",
-     "category": "industry",
-     "region": "DE",
-     "org": "Bosch",
-     "tag": "Bosch",
-     "visa": "",
-     "priority": true
-    },
-    {
-     "id": "sr-744000166156608",
-     "title": "Systemintegrator/-in (w/m/div.) im Team Airports",
-     "url": "https://jobs.smartrecruiters.com/BoschGroup/744000166156608",
-     "source": "Bosch",
-     "category": "industry",
-     "region": "DE",
-     "org": "Bosch",
-     "tag": "Bosch",
-     "visa": "",
-     "priority": true
-    },
-    {
-     "id": "a4ad194dddff",
-     "title": "PhD Transformation Studies Art x Science joint programme of the University of Applied Arts Vienna and Johannes Kepler University Linz, call 2027/28",
-     "url": "https://euraxess.ec.europa.eu/jobs/486473",
-     "source": "EURAXESS",
-     "category": "academic",
-     "region": "EU",
-     "org": "",
-     "tag": "",
-     "visa": "",
-     "priority": false
-    },
-    {
-     "id": "8af50fe0f649",
-     "title": "Architect-Researcher for the implementation of a European project",
-     "url": "https://euraxess.ec.europa.eu/jobs/486472",
-     "source": "EURAXESS",
-     "category": "academic",
-     "region": "EU",
-     "org": "",
-     "tag": "",
-     "visa": "",
-     "priority": false
-    },
-    {
-     "id": "240c37910992",
-     "title": "Development of a Lunar Inter-Asset Network (Diciembre Extra 7)",
-     "url": "https://euraxess.ec.europa.eu/jobs/486471",
-     "source": "EURAXESS",
-     "category": "academic",
-     "region": "EU",
-     "org": "",
-     "tag": "",
-     "visa": "",
-     "priority": false
-    },
-    {
-     "id": "a43b2122bd74",
-     "title": "Postdoc – Satellite remote sensing of snow depth and glaciers (CO3D / Pléiades) M/F",
-     "url": "https://euraxess.ec.europa.eu/jobs/486429",
-     "source": "EURAXESS",
-     "category": "academic",
-     "region": "EU",
-     "org": "",
-     "tag": "",
-     "visa": "",
-     "priority": false
-    },
-    {
-     "id": "c0f8efb2ca2a",
-     "title": "Postdoctoral Researcher, Data-driven Protein Design and Analysis",
-     "url": "https://euraxess.ec.europa.eu/jobs/486430",
-     "source": "EURAXESS",
-     "category": "academic",
-     "region": "EU",
-     "org": "",
-     "tag": "",
-     "visa": "",
-     "priority": false
-    },
-    {
-     "id": "65447c3f117b",
-     "title": "Doctoral Researcher in Responsible AI in Craft",
-     "url": "https://euraxess.ec.europa.eu/jobs/486431",
-     "source": "EURAXESS",
-     "category": "academic",
-     "region": "EU",
-     "org": "",
-     "tag": "",
-     "visa": "",
-     "priority": false
-    },
-    {
-     "id": "e1eb4d56b5ca",
-     "title": "Professor, Energy strategy",
-     "url": "https://euraxess.ec.europa.eu/jobs/486432",
-     "source": "EURAXESS",
-     "category": "academic",
-     "region": "EU",
-     "org": "",
-     "tag": "",
-     "visa": "",
-     "priority": false
-    },
-    {
-     "id": "4a28d58ab288",
-     "title": "Postdoctoral Researcher in Autonomous Superconducting Quantum Processors",
-     "url": "https://euraxess.ec.europa.eu/jobs/486433",
-     "source": "EURAXESS",
-     "category": "academic",
-     "region": "EU",
-     "org": "",
-     "tag": "",
-     "visa": "",
-     "priority": false
-    },
-    {
-     "id": "6d51dc3760e2",
-     "title": "Postdoctoral Researcher –SFQ Electronics for Superconducting Autonomous Quantum Processor",
-     "url": "https://euraxess.ec.europa.eu/jobs/486434",
-     "source": "EURAXESS",
-     "category": "academic",
-     "region": "EU",
-     "org": "",
-     "tag": "",
-     "visa": "",
-     "priority": false
-    },
-    {
-     "id": "f9190ec635ac",
-     "title": "Assistant Professor, Marketing",
-     "url": "https://euraxess.ec.europa.eu/jobs/486435",
-     "source": "EURAXESS",
-     "category": "academic",
-     "region": "EU",
-     "org": "",
-     "tag": "",
-     "visa": "",
-     "priority": false
-    }
-   ]
   }
  ],
  "seen": [
@@ -5733,6 +5421,13 @@
   "sr-744000168738159",
   "sr-744000168800359",
   "sr-744000168809014",
-  "sr-744000168809989"
+  "sr-744000168809989",
+  "2f0f4e8320c5",
+  "58aad7cdb3ff",
+  "825705b36139",
+  "a74f6314117c",
+  "c7bcac9c6c35",
+  "c904bed5c691",
+  "f44607d5c481"
  ]
 }
