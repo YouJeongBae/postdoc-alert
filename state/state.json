@@ -2,6 +2,83 @@
  "humboldt_status": "open",
  "history": [
   {
+   "date": "2026-12-27",
+   "items": [
+    {
+     "id": "28cacc0558a5",
+     "title": "Postdoc (f/m/x) - Redox Biology and Neurodegeneration",
+     "url": "https://euraxess.ec.europa.eu/jobs/490471",
+     "source": "EURAXESS",
+     "category": "academic",
+     "region": "EU",
+     "org": "",
+     "tag": "",
+     "visa": "",
+     "priority": false
+    },
+    {
+     "id": "ce78e51b6783",
+     "title": "PhD in Quantum Computing for Power Systems",
+     "url": "https://euraxess.ec.europa.eu/jobs/490449",
+     "source": "EURAXESS",
+     "category": "academic",
+     "region": "EU",
+     "org": "",
+     "tag": "",
+     "visa": "",
+     "priority": false
+    },
+    {
+     "id": "1905958e209e",
+     "title": "Postdoctoral position in de novo antibody and protein binder design",
+     "url": "https://euraxess.ec.europa.eu/jobs/490450",
+     "source": "EURAXESS",
+     "category": "academic",
+     "region": "EU",
+     "org": "",
+     "tag": "",
+     "visa": "",
+     "priority": false
+    },
+    {
+     "id": "efd13fdf3072",
+     "title": "Postdoctoral Researcher in deep reflection seismic imaging for investigating fluid accumulation and pathways in the Lesser Antilles Subduction Zone (M",
+     "url": "https://euraxess.ec.europa.eu/jobs/490451",
+     "source": "EURAXESS",
+     "category": "academic",
+     "region": "EU",
+     "org": "",
+     "tag": "",
+     "visa": "",
+     "priority": false
+    },
+    {
+     "id": "ffd503157ec2",
+     "title": "(M/F) Postdoctoral position in high-contrast imaging and exoplanet characterization",
+     "url": "https://euraxess.ec.europa.eu/jobs/490452",
+     "source": "EURAXESS",
+     "category": "academic",
+     "region": "EU",
+     "org": "",
+     "tag": "",
+     "visa": "",
+     "priority": false
+    },
+    {
+     "id": "d3ad57c45df1",
+     "title": "Postdoctoral Researcher (M/F) – Tissue biophysics and dynamic 3D imaging in tardigrades",
+     "url": "https://euraxess.ec.europa.eu/jobs/490453",
+     "source": "EURAXESS",
+     "category": "academic",
+     "region": "EU",
+     "org": "",
+     "tag": "",
+     "visa": "",
+     "priority": false
+    }
+   ]
+  },
+  {
    "date": "2026-12-26",
    "items": [
     {
@@ -3257,287 +3334,6 @@
      "priority": false
     }
    ]
-  },
-  {
-   "date": "2026-12-12",
-   "items": [
-    {
-     "id": "sr-744000166746430",
-     "title": "Principal Facilities Electrical Engineer (High Voltage)",
-     "url": "https://jobs.smartrecruiters.com/BoschGroup/744000166746430",
-     "source": "Bosch",
-     "category": "industry",
-     "region": "US",
-     "org": "Bosch",
-     "tag": "Bosch",
-     "visa": "⚠️ 비자 스폰서 여부 확인 필요",
-     "priority": true
-    },
-    {
-     "id": "sr-744000166739074",
-     "title": "Marketing Automation Manager",
-     "url": "https://jobs.smartrecruiters.com/BoschGroup/744000166739074",
-     "source": "Bosch",
-     "category": "industry",
-     "region": "US",
-     "org": "Bosch",
-     "tag": "Bosch",
-     "visa": "⚠️ 비자 스폰서 여부 확인 필요",
-     "priority": true
-    },
-    {
-     "id": "sr-744000166696619",
-     "title": "Manager - Sales",
-     "url": "https://jobs.smartrecruiters.com/BoschGroup/744000166696619",
-     "source": "Bosch",
-     "category": "industry",
-     "region": "US",
-     "org": "Bosch",
-     "tag": "Bosch",
-     "visa": "⚠️ 비자 스폰서 여부 확인 필요",
-     "priority": true
-    },
-    {
-     "id": "sr-744000166686348",
-     "title": "Core Buyer– Remanufacturing (Rotating Machines)",
-     "url": "https://jobs.smartrecruiters.com/BoschGroup/744000166686348",
-     "source": "Bosch",
-     "category": "industry",
-     "region": "US",
-     "org": "Bosch",
-     "tag": "Bosch",
-     "visa": "⚠️ 비자 스폰서 여부 확인 필요",
-     "priority": true
-    },
-    {
-     "id": "sr-744000166679609",
-     "title": "Sales Engineer - Automation & Electrification (East Region)",
-     "url": "https://jobs.smartrecruiters.com/BoschGroup/744000166679609",
-     "source": "Bosch",
-     "category": "industry",
-     "region": "US",
-     "org": "Bosch",
-     "tag": "Bosch",
-     "visa": "⚠️ 비자 스폰서 여부 확인 필요",
-     "priority": true
-    },
-    {
-     "id": "sr-744000166669955",
-     "title": "AI & Software Developer",
-     "url": "https://jobs.smartrecruiters.com/BoschGroup/744000166669955",
-     "source": "Bosch",
-     "category": "industry",
-     "region": "HU",
-     "org": "Bosch",
-     "tag": "Bosch",
-     "visa": "",
-     "priority": true
-    },
-    {
-     "id": "sr-744000166671033",
-     "title": "Integration & Application Support Specialist",
-     "url": "https://jobs.smartrecruiters.com/BoschGroup/744000166671033",
-     "source": "Bosch",
-     "category": "industry",
-     "region": "HU",
-     "org": "Bosch",
-     "tag": "Bosch",
-     "visa": "",
-     "priority": true
-    },
-    {
-     "id": "sr-744000166668999",
-     "title": "Manufacturing IT & MES Engineer",
-     "url": "https://jobs.smartrecruiters.com/BoschGroup/744000166668999",
-     "source": "Bosch",
-     "category": "industry",
-     "region": "HU",
-     "org": "Bosch",
-     "tag": "Bosch",
-     "visa": "",
-     "priority": true
-    },
-    {
-     "id": "sr-744000166658234",
-     "title": "Sales Operations & Data Management Specialist",
-     "url": "https://jobs.smartrecruiters.com/BoschGroup/744000166658234",
-     "source": "Bosch",
-     "category": "industry",
-     "region": "HU",
-     "org": "Bosch",
-     "tag": "Bosch",
-     "visa": "",
-     "priority": true
-    },
-    {
-     "id": "sr-744000166640789",
-     "title": "Mechanical Lead Designer at Power Electronics Engineering",
-     "url": "https://jobs.smartrecruiters.com/BoschGroup/744000166640789",
-     "source": "Bosch",
-     "category": "industry",
-     "region": "HU",
-     "org": "Bosch",
-     "tag": "Bosch",
-     "visa": "",
-     "priority": true
-    },
-    {
-     "id": "sr-744000166757109",
-     "title": "Engineering Specialist I-II (depending on exp) C shift, Sunday- Tuesday, every other Saturday 6pm-6am",
-     "url": "https://jobs.smartrecruiters.com/BoschGroup/744000166757109",
-     "source": "Bosch",
-     "category": "industry",
-     "region": "US",
-     "org": "Bosch",
-     "tag": "Bosch",
-     "visa": "⚠️ 비자 스폰서 여부 확인 필요",
-     "priority": true
-    },
-    {
-     "id": "sr-744000166673829",
-     "title": "Data Engineer",
-     "url": "https://jobs.smartrecruiters.com/BoschGroup/744000166673829",
-     "source": "Bosch",
-     "category": "industry",
-     "region": "HU",
-     "org": "Bosch",
-     "tag": "Bosch",
-     "visa": "",
-     "priority": true
-    },
-    {
-     "id": "sr-744000166665229",
-     "title": "IT Portfolio Tracker & Automation Specialist",
-     "url": "https://jobs.smartrecruiters.com/BoschGroup/744000166665229",
-     "source": "Bosch",
-     "category": "industry",
-     "region": "HU",
-     "org": "Bosch",
-     "tag": "Bosch",
-     "visa": "",
-     "priority": true
-    },
-    {
-     "id": "sr-744000166647661",
-     "title": "Elektroniker / Sicherheitstechniker - Gebiet Augsburg / Donauwörth (w/m/div.)",
-     "url": "https://jobs.smartrecruiters.com/BoschGroup/744000166647661",
-     "source": "Bosch",
-     "category": "industry",
-     "region": "DE",
-     "org": "Bosch",
-     "tag": "Bosch",
-     "visa": "",
-     "priority": true
-    },
-    {
-     "id": "sr-744000166641980",
-     "title": "Senior AI Software Engineer (w/m/div.)",
-     "url": "https://jobs.smartrecruiters.com/BoschGroup/744000166641980",
-     "source": "Bosch",
-     "category": "industry",
-     "region": "AT",
-     "org": "Bosch",
-     "tag": "Bosch",
-     "visa": "",
-     "priority": true
-    },
-    {
-     "id": "sr-744000166640730",
-     "title": "Elektroniker / Sicherheitstechniker - Gebiet Nürnberg / Erlangen (w/m/div.)",
-     "url": "https://jobs.smartrecruiters.com/BoschGroup/744000166640730",
-     "source": "Bosch",
-     "category": "industry",
-     "region": "DE",
-     "org": "Bosch",
-     "tag": "Bosch",
-     "visa": "",
-     "priority": true
-    },
-    {
-     "id": "sr-744000166640914",
-     "title": "MES Application Engineer (Manufacturing & Traceability Systems)",
-     "url": "https://jobs.smartrecruiters.com/BoschGroup/744000166640914",
-     "source": "Bosch",
-     "category": "industry",
-     "region": "HU",
-     "org": "Bosch",
-     "tag": "Bosch",
-     "visa": "",
-     "priority": true
-    },
-    {
-     "id": "23e1394d6add",
-     "title": "Postdoctoral fellow in marine fish ecology at SLU Aqua, Lysekil",
-     "url": "https://euraxess.ec.europa.eu/jobs/487073",
-     "source": "EURAXESS",
-     "category": "academic",
-     "region": "EU",
-     "org": "",
-     "tag": "",
-     "visa": "",
-     "priority": false
-    },
-    {
-     "id": "12134aafb33a",
-     "title": "PhD-student in Wood and Bionanocomposites – Process-structure-property relationship of novel biobased composites",
-     "url": "https://euraxess.ec.europa.eu/jobs/487074",
-     "source": "EURAXESS",
-     "category": "academic",
-     "region": "EU",
-     "org": "",
-     "tag": "",
-     "visa": "",
-     "priority": false
-    },
-    {
-     "id": "9144891d089f",
-     "title": "Researcher in Forest Inventory and Remote Sensing",
-     "url": "https://euraxess.ec.europa.eu/jobs/487075",
-     "source": "EURAXESS",
-     "category": "academic",
-     "region": "EU",
-     "org": "",
-     "tag": "",
-     "visa": "",
-     "priority": false
-    },
-    {
-     "id": "4eef0b02f6f5",
-     "title": "University Assistant (must hold a Doctorate/Ph.D. degree) for a full-time, temporary position",
-     "url": "https://euraxess.ec.europa.eu/jobs/487076",
-     "source": "EURAXESS",
-     "category": "academic",
-     "region": "EU",
-     "org": "",
-     "tag": "",
-     "visa": "",
-     "priority": false
-    },
-    {
-     "id": "9a3718b04fca",
-     "title": "Postdoctoral researcher in molecular and cellular Alzheimer disease research",
-     "url": "https://euraxess.ec.europa.eu/jobs/487080",
-     "source": "EURAXESS",
-     "category": "academic",
-     "region": "EU",
-     "org": "",
-     "tag": "",
-     "visa": "",
-     "priority": false
-    },
-    {
-     "id": "98ac361f642a",
-     "title": "Head of Biobank & Data Infrastructure (f/m/d)",
-     "url": "https://euraxess.ec.europa.eu/jobs/487082",
-     "source": "EURAXESS",
-     "category": "academic",
-     "region": "EU",
-     "org": "",
-     "tag": "",
-     "visa": "",
-     "priority": false
-    }
-   ]
   }
  ],
  "seen": [
@@ -5101,6 +4897,12 @@
   "950b8fb54800",
   "c9f1f508d308",
   "d1e3001d8e52",
-  "sr-744000168974019"
+  "sr-744000168974019",
+  "1905958e209e",
+  "28cacc0558a5",
+  "ce78e51b6783",
+  "d3ad57c45df1",
+  "efd13fdf3072",
+  "ffd503157ec2"
  ]
 }
